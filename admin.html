@@ -1,0 +1,644 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | ONE CLICK SERVICES</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <!-- ADMIN LOGIN PAGE -->
+
+    <div class="login-page" id="loginPage">
+
+        <div class="login-box">
+
+            <div class="admin-logo">OCS</div>
+
+            <h1>OWNER LOGIN</h1>
+            <p>ONE CLICK SERVICES</p>
+
+            <form id="loginForm">
+
+                <label>Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email address"
+                    required
+                >
+
+                <label>Password</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit">
+                    LOGIN TO DASHBOARD
+                </button>
+
+            </form>
+
+            <a href="index.html" class="back-link">
+                ← Back to Website
+            </a>
+
+            <p class="login-note">
+                Authorized Owner Access Only
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- ADMIN DASHBOARD -->
+
+    <div class="dashboard" id="dashboard" hidden>
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="sidebar-logo">
+
+                <h2>ONE CLICK</h2>
+
+                <span>SERVICES ADMIN</span>
+
+            </div>
+
+
+            <div class="owner-info">
+
+                <div class="owner-avatar">KD</div>
+
+                <h3>KAIF DEBATER</h3>
+
+                <p>Website Owner</p>
+
+            </div>
+
+
+            <nav class="admin-nav">
+
+                <button
+                    class="nav-btn active"
+                    data-section="overview">
+                    Dashboard
+                </button>
+
+                <button
+                    class="nav-btn"
+                    data-section="jobs">
+                    Manage Jobs
+                </button>
+
+                <button
+                    class="nav-btn"
+                    data-section="admissions">
+                    Manage Admissions
+                </button>
+
+                <button
+                    class="nav-btn"
+                    data-section="products">
+                    Digital Products
+                </button>
+
+                <button
+                    class="nav-btn"
+                    data-section="settings">
+                    Website Settings
+                </button>
+
+            </nav>
+
+
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+
+        </aside>
+
+
+        <!-- MAIN DASHBOARD -->
+
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+
+                    <h1>Admin Dashboard</h1>
+
+                    <p>Welcome back, KAIF DEBATER!</p>
+
+                </div>
+
+                <a
+                    href="index.html"
+                    target="_blank"
+                    class="view-site">
+                    View Website ↗
+                </a>
+
+            </header>
+
+
+            <!-- DASHBOARD OVERVIEW -->
+
+            <section
+                class="admin-section"
+                id="overview">
+
+                <h2>Website Overview</h2>
+
+                <p>
+                    Manage your complete website from one place.
+                </p>
+
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+
+                        <h3>Total Jobs</h3>
+
+                        <strong id="totalJobs">0</strong>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <h3>Total Admissions</h3>
+
+                        <strong id="totalAdmissions">0</strong>
+
+                    </div>
+
+
+                    <div class="stat-card">
+
+                        <h3>Digital Products</h3>
+
+                        <strong id="totalProducts">0</strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="welcome-card">
+
+                    <h2>ONE CLICK SERVICES</h2>
+
+                    <p>Your Future, One Click Away!</p>
+
+                    <p>Owner: KAIF DEBATER</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- JOB MANAGEMENT -->
+
+            <section
+                class="admin-section"
+                id="jobs"
+                hidden>
+
+                <h2>Manage Jobs</h2>
+
+                <p>
+                    Add Government and Private Job Opportunities.
+                </p>
+
+
+                <div class="form-card">
+
+                    <h3>Add New Job</h3>
+
+                    <form id="jobForm">
+
+                        <label>Job Title</label>
+
+                        <input
+                            type="text"
+                            id="jobTitle"
+                            placeholder="Police Constable Jobs"
+                            required
+                        >
+
+
+                        <label>Department / Organization</label>
+
+                        <input
+                            type="text"
+                            id="jobDepartment"
+                            placeholder="Enter Department Name"
+                            required
+                        >
+
+
+                        <label>Job Type</label>
+
+                        <select id="jobType" required>
+
+                            <option value="">
+                                Select Job Type
+                            </option>
+
+                            <option>Government</option>
+
+                            <option>Private</option>
+
+                            <option>Contract</option>
+
+                        </select>
+
+
+                        <label>Job Location</label>
+
+                        <input
+                            type="text"
+                            id="jobLocation"
+                            placeholder="Enter Job Location"
+                        >
+
+
+                        <label>Last Date</label>
+
+                        <input
+                            type="date"
+                            id="jobDeadline"
+                        >
+
+
+                        <label>Job Description</label>
+
+                        <textarea
+                            id="jobDescription"
+                            rows="5"
+                            placeholder="Write complete job details..."
+                            required
+                        ></textarea>
+
+
+                        <label>Official Application Link</label>
+
+                        <input
+                            type="url"
+                            id="jobLink"
+                            placeholder="https://example.com"
+                        >
+
+
+                        <button
+                            type="submit"
+                            class="save-btn">
+                            Publish Job
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <div class="table-card">
+
+                    <h3>Published Jobs</h3>
+
+                    <div id="adminJobsList">
+                        No jobs added yet.
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ADMISSION MANAGEMENT -->
+
+            <section
+                class="admin-section"
+                id="admissions"
+                hidden>
+
+                <h2>Manage Admissions</h2>
+
+                <p>
+                    Manage School, College, Board and University Admissions.
+                </p>
+
+
+                <div class="form-card">
+
+                    <h3>Add New Admission</h3>
+
+                    <form id="admissionForm">
+
+                        <label>Institute Name</label>
+
+                        <input
+                            type="text"
+                            id="instituteName"
+                            placeholder="Enter Institute Name"
+                            required
+                        >
+
+
+                        <label>Admission Category</label>
+
+                        <select
+                            id="admissionCategory"
+                            required>
+
+                            <option value="">
+                                Select Category
+                            </option>
+
+                            <option>School</option>
+
+                            <option>College</option>
+
+                            <option>University</option>
+
+                            <option>Board</option>
+
+                            <option>Other</option>
+
+                        </select>
+
+
+                        <label>Program / Class</label>
+
+                        <input
+                            type="text"
+                            id="admissionProgram"
+                            placeholder="BS, FA, ICS, Matric etc."
+                        >
+
+
+                        <label>Institute Location</label>
+
+                        <input
+                            type="text"
+                            id="admissionLocation"
+                            placeholder="Enter Location"
+                        >
+
+
+                        <label>Last Date</label>
+
+                        <input
+                            type="date"
+                            id="admissionDeadline"
+                        >
+
+
+                        <label>Admission Details</label>
+
+                        <textarea
+                            id="admissionDescription"
+                            rows="5"
+                            placeholder="Enter admission details..."
+                            required
+                        ></textarea>
+
+
+                        <label>Official Admission Link</label>
+
+                        <input
+                            type="url"
+                            id="admissionLink"
+                            placeholder="https://example.com"
+                        >
+
+
+                        <button
+                            type="submit"
+                            class="save-btn">
+                            Publish Admission
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <div class="table-card">
+
+                    <h3>Published Admissions</h3>
+
+                    <div id="adminAdmissionsList">
+                        No admissions added yet.
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- DIGITAL PRODUCTS MANAGEMENT -->
+
+            <section
+                class="admin-section"
+                id="products"
+                hidden>
+
+                <h2>Digital Products</h2>
+
+                <p>
+                    Add and manage your digital products.
+                </p>
+
+
+                <div class="form-card">
+
+                    <h3>Add New Product</h3>
+
+                    <form id="productForm">
+
+                        <label>Product Name</label>
+
+                        <input
+                            type="text"
+                            id="productName"
+                            placeholder="Enter Product Name"
+                            required
+                        >
+
+
+                        <label>Product Category</label>
+
+                        <input
+                            type="text"
+                            id="productCategory"
+                            placeholder="E-book, Template, Course"
+                        >
+
+
+                        <label>Product Price (PKR)</label>
+
+                        <input
+                            type="number"
+                            id="productPrice"
+                            min="0"
+                            placeholder="Enter Price"
+                            required
+                        >
+
+
+                        <label>Product Image URL</label>
+
+                        <input
+                            type="url"
+                            id="productImage"
+                            placeholder="https://example.com/image.jpg"
+                        >
+
+
+                        <label>Product Description</label>
+
+                        <textarea
+                            id="productDescription"
+                            rows="5"
+                            placeholder="Describe your product..."
+                            required
+                        ></textarea>
+
+
+                        <label>Digital Product Download Link</label>
+
+                        <input
+                            type="url"
+                            id="productDownload"
+                            placeholder="Optional download link"
+                        >
+
+
+                        <button
+                            type="submit"
+                            class="save-btn">
+                            Publish Product
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <div class="table-card">
+
+                    <h3>Available Products</h3>
+
+                    <div id="adminProductsList">
+                        No products added yet.
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- WEBSITE SETTINGS -->
+
+            <section
+                class="admin-section"
+                id="settings"
+                hidden>
+
+                <h2>Website Settings</h2>
+
+                <p>Manage your business information.</p>
+
+
+                <div class="form-card">
+
+                    <form id="settingsForm">
+
+                        <label>Website Name</label>
+
+                        <input
+                            type="text"
+                            id="siteName"
+                            value="ONE CLICK SERVICES"
+                        >
+
+
+                        <label>Owner Name</label>
+
+                        <input
+                            type="text"
+                            id="ownerName"
+                            value="KAIF DEBATER"
+                        >
+
+
+                        <label>WhatsApp Number</label>
+
+                        <input
+                            type="tel"
+                            id="siteWhatsApp"
+                            value="03177416918"
+                        >
+
+
+                        <label>Business Location</label>
+
+                        <input
+                            type="text"
+                            id="siteLocation"
+                            value="Chak Ajjuwala, Tehsil Depalpur, District Okara"
+                        >
+
+
+                        <button
+                            type="submit"
+                            class="save-btn">
+                            Save Settings
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+
+            <footer class="admin-footer">
+
+                © 2026 ONE CLICK SERVICES
+
+                <br>
+
+                Designed & Managed by KAIF DEBATER
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="admin.js"></script>
+
+</body>
+</html>

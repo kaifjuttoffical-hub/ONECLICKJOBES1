@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONE CLICK SERVICES | Jobs, Admissions, Online Services & Digital Products</title>
+<meta name="description" content="ONE CLICK SERVICES by Kaif Debater, Okara. Jobs, admissions, online services and digital products. Apply on WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b5fff'/><text x='50' y='68' font-size='58' font-weight='800' text-anchor='middle' fill='white' font-family='Arial'>1</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">ONE CLICK <span>SERVICES</span></a>
+    <a class="wa-link" id="navWa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>Jobs, admissions and online services in one click.</h1>
+      <p>Browse what is open right now, tap Apply Now or Order Now, and we continue on WhatsApp. Run by Kaif Debater, Chak Ajjuwala, Depalpur, Okara.</p>
+      <div class="cta">
+        <a class="btn btn-wa" href="#listings">See what is available</a>
+        <a class="btn btn-ghost" id="heroWa" href="#" target="_blank" rel="noopener">Message on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="listings">
+    <div class="wrap">
+      <h2>What do you need today?</h2>
+      <p class="sub">Choose a category to see current listings.</p>
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p class="sub">Four simple steps from browsing to getting your work done.</p>
+      <div class="steps">
+        <div class="step"><strong>1. Choose</strong><p>Pick Jobs, Admissions, Online Services or Digital Products.</p></div>
+        <div class="step"><strong>2. Select</strong><p>Open the listing you need and read the details.</p></div>
+        <div class="step"><strong>3. Click</strong><p>Tap Apply Now or Order Now.</p></div>
+        <div class="step"><strong>4. Chat</strong><p>WhatsApp opens with your message ready. Send it and we reply.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="contact">
+    <div class="wrap about-grid">
+      <div>
+        <h2>About ONE CLICK SERVICES</h2>
+        <p>We help people in and around Depalpur find job openings, check admission notices, get online services done and download useful digital products. Pick an item, tap the button and our team replies on WhatsApp.</p>
+      </div>
+      <div class="contact-box">
+        <p><strong>Owner:</strong> Kaif Debater</p>
+        <p><strong>Location:</strong> Chak Ajjuwala, Tehsil Depalpur, District Okara</p>
+        <p><strong>WhatsApp:</strong> 0317 7416918</p>
+        <a class="btn btn-wa" id="contactWa" href="#" target="_blank" rel="noopener">Chat now</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="yr"></span> ONE CLICK SERVICES. All rights reserved.</span>
+    <button id="openAdmin" type="button">Owner login</button>
+  </div>
+</footer>
+
+<a class="fab" id="fabWa" href="#" target="_blank" rel="noopener">WhatsApp us</a>
+
+<!-- Admin dashboard -->
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Admin">
+  <div class="panel">
+    <div class="panel-head">
+      <h2 id="panelTitle">Owner login</h2>
+      <button class="x" id="closeAdmin" aria-label="Close">&times;</button>
+    </div>
+
+    <div id="loginView">
+      <label for="email">Email</label>
+      <input id="email" type="email" autocomplete="username">
+      <label for="pass">Password</label>
+      <input id="pass" type="password" autocomplete="current-password">
+      <p class="msg err hidden" id="loginErr">Wrong email or password. Try again.</p>
+      <br><button class="btn btn-primary" id="loginBtn" type="button">Log in</button>
+    </div>
+
+    <div id="adminView" class="hidden">
+      <label for="aCat">Category</label>
+      <select id="aCat">
+        <option>Jobs</option><option>Admissions</option>
+        <option>Online Services</option><option>Digital Products</option>
+      </select>
+      <label for="aTitle">Title</label>
+      <input id="aTitle" type="text" placeholder="e.g. Junior Clerk, Okara">
+      <label for="aDesc">Description</label>
+      <textarea id="aDesc" placeholder="Short details people should know"></textarea>
+      <label for="aMeta">Price or last date</label>
+      <input id="aMeta" type="text" placeholder="e.g. Rs. 500 or Last date: 15 Dec">
+      <br>
+      <button class="btn btn-primary" id="saveBtn" type="button">Publish</button>
+      <button class="btn btn-del hidden" id="cancelBtn" type="button" style="margin-left:8px">Cancel edit</button>
+      <button class="btn btn-del" id="logoutBtn" type="button" style="margin-left:8px">Log out</button>
+      <p class="msg ok hidden" id="saveMsg">Published.</p>
+      <div class="admin-list" id="adminList"></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
